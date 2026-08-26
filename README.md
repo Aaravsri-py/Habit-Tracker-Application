@@ -1,34 +1,39 @@
-# 🌿 Premium Native Android Habit Tracker
+# 🌿 HabitFlow Premium - The Elite Habit Tracker
 
-A minimal, high-end Native Android application built to track daily habits and completion streaks. This application utilizes a clean, whitespace-heavy layout inspired by modern premium utility software design aesthetics.
+A minimal, high-end Web application built to track daily habits and completion streaks. This application utilizes a clean, whitespace-heavy layout with **Glassmorphism** aesthetics, inspired by modern premium utility software.
 
-## 🛠️ Architecture & Tech Stack
+## 🛠️ Tech Stack & Architecture
 
-This project strictly adheres to Modern Android Development (MAD) ecosystem standards:
-* **UI Framework:** Jetpack Compose (Material 3 Adaptive Design Systems)
-* **Design Pattern:** MVVM (Model-View-ViewModel)
-* **Architecture Design:** Structured Clean Architecture layers for scalability and decoupling
-* **Database Persistency:** Room SQLite Local Database configuration for secure offline data management
-* **Language Platform:** 100% Kotlin incorporating modern built-in compiler optimization plugin pipelines
+This project is built for speed and elegance:
+* **UI Framework:** Vanilla HTML5 & CSS3 (Custom Glassmorphism Design System)
+* **Design Philosophy:** Responsive, Mobile-First, and Dark-Mode native.
+* **Logic:** Pure ES6+ JavaScript with State Management.
+* **Storage:** Persistent LocalStorage for zero-latency offline tracking.
+* **Icons:** FontAwesome 6.0 Integration.
 
-## ✨ Core Features
+## ✨ Premium Features
 
-* **Minimalist Dashboard Layout:** Displays your current daily tasks grouped cleanly by categories with check-state interactions.
-* **Horizontal Calendar Ribbon Strip:** A modern, visual week-view tracking widget positioned prominently at the top of the interface.
-* **Persistent Local Storage:** Implements local data entities, DAOs, and abstract data pipelines to track individual habit details securely.
-* **Broad Device Compatibility:** Securely compiled and digitally signed targeting Android 8.0+ (API Level 26+).
+* **Ribbon Calendar Widget:** A modern, visual week-view tracking widget positioned prominently at the top of the interface.
+* **Dynamic Dashboard:** Real-time calculation of completion rates, max streaks, and focus points.
+* **Gamified Experience:** Earn "Focus Points" for every streak day to keep you motivated.
+* **Categorized Habits:** Organized by Health, Mind, Work, and Learning with distinct visual themes.
+* **Responsive Sidebar:** Professional navigation layout that adapts to all screen sizes.
 
-## 📁 Project Directory Layout
+## 📁 Directory Structure
 
 ```text
-com.example.habit_tracker/
+WEB-APPLICATION/
 │
-├── data/           # Persistent Room SQLite Database engine, models, and local DAOs
-├── domain/         # Clean business logic boundaries and core entity data structures
-└── presentation/   # Jetpack Compose UI layout views and systemic application styling
+├── index.html      # Main application structure & Glassmorphism layers
+├── styles.css      # Custom design system, animations, and responsive breakpoints
+├── script.js       # App logic, state persistence, and dynamic DOM rendering
+└── README.md       # Project documentation
 ```
 
-## 🚀 Installation & Build Requirements
-* Android Studio (Koala / Ladybug or newer recommended)
-* Gradle 9.7.0+
-* Android SDK 34 (Compile target version)
+## 🚀 Getting Started
+1. Clone the repository.
+2. Open `index.html` in your favorite browser.
+3. Start your transformation journey.
+
+---
+*Created with ❤️ for detail-oriented achievers.*
