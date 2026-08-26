@@ -21,17 +21,17 @@
             </div>
 
             <nav class="nav-menu">
-                <a href="#" class="nav-item active"><i class="fas fa-th-large"></i> Dashboard</a>
-                <a href="#" class="nav-item"><i class="fas fa-chart-line"></i> Analytics</a>
-                <a href="#" class="nav-item"><i class="fas fa-award"></i> Badges</a>
-                <a href="#" class="nav-item"><i class="fas fa-cog"></i> Settings</a>
+                <a href="#" class="nav-item active"><i class="fas fa-th-large"></i> <span>Dashboard</span></a>
+                <a href="#" class="nav-item"><i class="fas fa-chart-line"></i> <span>Analytics</span></a>
+                <a href="#" class="nav-item"><i class="fas fa-award"></i> <span>Badges</span></a>
+                <a href="#" class="nav-item"><i class="fas fa-cog"></i> <span>Settings</span></a>
             </nav>
 
             <div class="user-card">
                 <div class="avatar">AS</div>
                 <div class="user-info">
                     <h4>Aarav</h4>
-                    <p>Level 5 Achiever</p>
+                    <p>Level 1 Beginner</p>
                 </div>
             </div>
         </aside>
@@ -40,10 +40,10 @@
             <header class="top-bar">
                 <div class="search-bar">
                     <i class="fas fa-search"></i>
-                    <input type="text" placeholder="Search habits...">
+                    <input type="text" placeholder="Search habits..." aria-label="Search habits">
                 </div>
                 <div class="top-actions">
-                    <button class="notification-btn"><i class="far fa-bell"></i></button>
+                    <button class="notification-btn" aria-label="Notifications"><i class="far fa-bell"></i></button>
                     <button id="add-habit-btn" class="btn-create">
                         <i class="fas fa-plus"></i> Create New
                     </button>
@@ -114,7 +114,7 @@
             </div>
             <form id="habit-form">
                 <div class="input-group">
-                    <label>Habit Name</label>
+                    <label for="habit-name">Habit Name</label>
                     <input type="text" id="habit-name" placeholder="What's your new commitment?" required>
                 </div>
 
@@ -123,25 +123,25 @@
                     <div class="category-grid">
                         <label class="cat-card">
                             <input type="radio" name="category" value="health" checked>
-                            <div class="cat-content"><i class="fas fa-running"></i><span>Health</span></div>
+                            <span class="cat-content"><i class="fas fa-running"></i> Health</span>
                         </label>
                         <label class="cat-card">
                             <input type="radio" name="category" value="mind">
-                            <div class="cat-content"><i class="fas fa-brain"></i><span>Mind</span></div>
+                            <span class="cat-content"><i class="fas fa-brain"></i> Mind</span>
                         </label>
                         <label class="cat-card">
                             <input type="radio" name="category" value="work">
-                            <div class="cat-content"><i class="fas fa-laptop-code"></i><span>Work</span></div>
+                            <span class="cat-content"><i class="fas fa-laptop-code"></i> Work</span>
                         </label>
                         <label class="cat-card">
                             <input type="radio" name="category" value="learn">
-                            <div class="cat-content"><i class="fas fa-graduation-cap"></i><span>Learn</span></div>
+                            <span class="cat-content"><i class="fas fa-graduation-cap"></i> Learn</span>
                         </label>
                     </div>
                 </div>
 
                 <div class="input-group">
-                    <label>Frequency</label>
+                    <label for="habit-freq">Frequency</label>
                     <select id="habit-freq">
                         <option value="daily">Every Day</option>
                         <option value="weekday">Weekdays Only</option>
