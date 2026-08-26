@@ -1,0 +1,17 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Android
+.gradle/
+build/
+captures/
+*.apk
+*.aar
+
+# System files
+.DS_Store
+Thumbs.db
